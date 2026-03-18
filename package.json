@@ -1,0 +1,21 @@
+{
+  "name": "ootmd-multiplayer-backend",
+  "version": "1.0.0",
+  "description": "Backend WebSocket pour le mode multijoueur du film interactif",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["websocket", "multiplayer", "film-interactif"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
